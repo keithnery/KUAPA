@@ -20,6 +20,24 @@ Works on desktop and mobile
 > [!TIP]
 > Try tapping the logo on the website
 
+## Project structure
+
+```
+KUAPA/
+├── assets/
+│   ├── favicon.png
+│   ├── logo.png
+│   ├── mata.mp3
+│   └── pattern.png
+├── .gitignore
+├── LICENSE
+├── README.md
+├── dictionary.json
+├── index.html
+├── script.js
+└── style.css
+```
+
 ## Changelog
 
 ### [v1.0.0] - 2026-11
